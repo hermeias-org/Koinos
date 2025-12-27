@@ -1,0 +1,28 @@
+{
+  "name": "p2p-marketplace",
+  "version": "1.0.0",
+  "description": "Peer-to-peer marketplace application",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "deploy": "npm run build && npm start",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "reset-admin": "node reset-admin.js",
+    "update-maxelpay": "node update-maxelpay-keys.js"
+  },
+  "keywords": ["marketplace", "p2p", "ecommerce"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+

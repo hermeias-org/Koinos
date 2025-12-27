@@ -1,0 +1,45 @@
+.payment-success {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.success-message {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(232, 232, 232, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #E8E8E8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  margin: 0 auto 30px;
+  font-weight: bold;
+  border: 2px solid rgba(232, 232, 232, 0.4);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.success-message h1 {
+  color: #E8E8E8;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+.success-message p {
+  color: #D0D0D0;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+

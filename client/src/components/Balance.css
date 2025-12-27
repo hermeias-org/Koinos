@@ -1,0 +1,77 @@
+.balance-widget {
+  background: rgba(232, 232, 232, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(232, 232, 232, 0.3);
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(232, 232, 232, 0.2);
+}
+
+.balance-widget h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #E8E8E8;
+}
+
+.balance-amount {
+  margin-bottom: 15px;
+}
+
+.balance-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #E8E8E8;
+}
+
+.balance-details {
+  margin-bottom: 15px;
+  padding-top: 15px;
+  border-top: 1px solid rgba(232, 232, 232, 0.2);
+}
+
+.balance-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #E8E8E8;
+}
+
+.balance-actions {
+  margin-top: 15px;
+}
+
+.withdraw-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.withdraw-form input,
+.topup-form input {
+  padding: 8px;
+  border: 1px solid rgba(232, 232, 232, 0.3);
+  border-radius: 8px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #E8E8E8;
+}
+
+.topup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.topup-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.withdraw-actions {
+  display: flex;
+  gap: 10px;
+}
+

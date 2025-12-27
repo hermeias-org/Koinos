@@ -1,0 +1,172 @@
+.transactions-page {
+  padding: 20px 0;
+  animation: fadeIn 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.transactions-page h1 {
+  margin-bottom: 30px;
+  color: #E8E8E8;
+}
+
+.no-transactions {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(232, 232, 232, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(232, 232, 232, 0.2);
+  border: 1px solid rgba(232, 232, 232, 0.3);
+}
+
+.no-transactions p {
+  font-size: 18px;
+  color: #D0D0D0;
+  margin-bottom: 20px;
+}
+
+.transactions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.transaction-card {
+  background: rgba(232, 232, 232, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(232, 232, 232, 0.2);
+  border: 1px solid rgba(232, 232, 232, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  animation: fadeInUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)-out both;
+}
+
+.transaction-card:nth-child(1) { animation-delay: 0.1s; }
+.transaction-card:nth-child(2) { animation-delay: 0.15s; }
+.transaction-card:nth-child(3) { animation-delay: 0.2s; }
+.transaction-card:nth-child(4) { animation-delay: 0.25s; }
+.transaction-card:nth-child(5) { animation-delay: 0.3s; }
+
+.transaction-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(232, 232, 232, 0.25);
+  border-color: rgba(232, 232, 232, 0.5);
+}
+
+.transaction-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(232, 232, 232, 0.2);
+}
+
+.transaction-header h3 {
+  font-size: 20px;
+  color: #E8E8E8;
+  margin-bottom: 5px;
+}
+
+.transaction-date {
+  font-size: 14px;
+  color: #D0D0D0;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(232, 232, 232, 0.3);
+  animation: pulse 2s ease-in-out infinite;
+  transition: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.status-badge:hover {
+  transform: scale(1.1);
+}
+
+.status-pending {
+  background: rgba(232, 232, 232, 0.15);
+  color: #E8E8E8;
+}
+
+.status-completed {
+  background: rgba(232, 232, 232, 0.15);
+  color: #E8E8E8;
+}
+
+.status-cancelled {
+  background: rgba(208, 208, 208, 0.15);
+  color: #D0D0D0;
+}
+
+.transaction-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 20px;
+}
+
+.transaction-info p {
+  margin-bottom: 10px;
+  color: #D0D0D0;
+}
+
+.product-link {
+  color: #E8E8E8;
+  font-size: 14px;
+  margin-top: 10px;
+  display: inline-block;
+}
+
+.transaction-actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .transaction-details {
+    flex-direction: column;
+  }
+
+  .transaction-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .transaction-actions button {
+    width: 100%;
+  }
+}
+
+.fee-info {
+  font-size: 12px;
+  color: #D0D0D0;
+  font-weight: normal;
+}
+
+.seller-amount {
+  color: #E8E8E8;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.dispute-notice {
+  background: rgba(232, 232, 232, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(232, 232, 232, 0.4);
+  border-radius: 8px;
+  padding: 10px;
+  margin: 10px 0;
+  color: #E8E8E8;
+}
+

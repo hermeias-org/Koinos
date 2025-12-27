@@ -1,0 +1,10 @@
+.balance-page {
+  padding: 20px;
+  min-height: calc(100vh - 100px);
+}
+
+.balance-page h1 {
+  margin-bottom: 30px;
+  color: #E8E8E8;
+}
+

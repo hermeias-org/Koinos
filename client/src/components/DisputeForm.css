@@ -1,0 +1,49 @@
+.dispute-form {
+  background: rgba(232, 232, 232, 0.1);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(232, 232, 232, 0.4);
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(232, 232, 232, 0.2);
+}
+
+.dispute-form h3 {
+  margin-top: 0;
+  color: #E8E8E8;
+}
+
+.dispute-form .form-group {
+  margin-bottom: 15px;
+}
+
+.dispute-form label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #E8E8E8;
+}
+
+.dispute-form select,
+.dispute-form textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid rgba(232, 232, 232, 0.3);
+  border-radius: 8px;
+  font-family: inherit;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: #E8E8E8;
+}
+
+.dispute-form textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
